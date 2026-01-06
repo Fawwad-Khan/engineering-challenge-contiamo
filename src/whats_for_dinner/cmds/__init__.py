@@ -1,0 +1,1 @@
+"""Command scripts for whats_for_dinner."""

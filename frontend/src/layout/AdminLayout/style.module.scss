@@ -1,0 +1,32 @@
+.header {
+  color: white;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 50px;
+
+  // on small screens, reduce padding
+  @media (max-width: 600px) {
+    padding: 0 20px;
+  }
+
+  h1 {
+    text-align: left;
+  }
+}
+
+.content {
+  padding: 0 50px;
+  overflow: auto;
+
+  // on small screens, reduce padding
+  @media (max-width: 600px) {
+    padding: 0 20px;
+  }
+}
+
+.layout {
+  height: 100%;
+}

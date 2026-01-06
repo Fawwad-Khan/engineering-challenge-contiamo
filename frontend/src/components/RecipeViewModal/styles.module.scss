@@ -1,0 +1,97 @@
+.recipeModal {
+  :global(.ant-modal-content) {
+    border-radius: 12px;
+  }
+}
+
+.modalContent {
+  padding: 8px;
+}
+
+.header {
+  margin-bottom: 8px;
+
+  h2 {
+    margin-bottom: 8px;
+  }
+
+  .source {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+}
+
+.section {
+  margin-bottom: 24px;
+
+  .sectionTitle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+    color: #1890ff;
+
+    .icon {
+      font-size: 24px;
+    }
+  }
+}
+
+.ingredientsList {
+  display: flex;
+  flex-wrap: wrap;
+
+  .ingredientTag {
+    font-size: 14px;
+    padding: 4px 12px;
+    border-radius: 16px;
+  }
+}
+
+.instructionsList {
+  list-style-position: outside;
+  padding-left: 24px;
+  margin: 0;
+
+  .instructionItem {
+    margin-bottom: 16px;
+    line-height: 1.8;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    .instructionText {
+      margin: 0;
+      font-size: 15px;
+      color: rgba(0, 0, 0, 0.85);
+    }
+  }
+}
+
+.footer {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #f0f0f0;
+  text-align: center;
+}
+
+// Responsive design
+@media (max-width: 768px) {
+  .modalContent {
+    padding: 4px;
+  }
+
+  .header h2 {
+    font-size: 20px;
+  }
+
+  .instructionsList {
+    padding-left: 20px;
+
+    .instructionItem .instructionText {
+      font-size: 14px;
+    }
+  }
+}

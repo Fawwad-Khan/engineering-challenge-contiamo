@@ -1,0 +1,149 @@
+$page-bg: #fafafa;
+$border: #f0f0f0;
+$white: #fff;
+
+/* Single source of truth for composer height to avoid mode jump */
+$composerMinHeight: 96px; /* matches a 2-row textarea visually */
+
+.page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: $page-bg;
+}
+
+.header {
+  padding: 16px 20px;
+  border-bottom: 1px solid $border;
+  background: $white;
+}
+
+.title {
+  margin: 0;
+}
+
+.main {
+  flex: 1;
+  overflow: auto;
+  padding: 16px;
+}
+
+.footer {
+  border-top: 1px solid $border;
+  background: $white;
+  padding: 12px 16px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.card {
+  width: 100%;
+  text-align: initial;
+}
+
+.composerTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.segmented {
+  /* hook */
+}
+
+.clearLink {
+  padding: 0;
+}
+
+.composerRow {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.inputPane {
+  flex: 1;
+  min-height: $composerMinHeight;
+  display: flex;
+}
+
+.textarea {
+  width: 100%;
+  min-height: $composerMinHeight !important;
+  resize: none;
+}
+
+.draggerWrap {
+  width: 100%;
+  min-height: $composerMinHeight;
+  display: flex;
+}
+
+.dragger {
+  width: 100%;
+  min-height: $composerMinHeight;
+
+  /* Keep Dragger content centered and consistent height */
+  :global(.ant-upload) {
+    min-height: $composerMinHeight;
+  }
+
+  :global(.ant-upload-drag) {
+    min-height: $composerMinHeight;
+    padding: 0;
+  }
+
+  :global(.ant-upload-btn) {
+    padding: 0 !important;
+  }
+
+  :global(.ant-upload-drag-container) {
+    min-height: $composerMinHeight;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+.dragIcon {
+  margin: 0 0 4px 0;
+  font-size: 22px;
+}
+
+.dragText {
+  margin: 0;
+  font-weight: 500;
+}
+
+.dragHint {
+  margin: 0;
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.primaryBtn {
+  flex: 0 0 auto;
+}
+
+.hintRow {
+  margin-top: 6px;
+}
+
+/* Responsive: stack button below input on small screens */
+@media (max-width: 640px) {
+  .composerRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .primaryBtn {
+    width: 100%;
+  }
+}
+
+.hintRow {
+  margin-top: 6px;
+}
